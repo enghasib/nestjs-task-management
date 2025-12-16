@@ -1,0 +1,29 @@
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{
+    "title":"js",
+    "description":"javascript"
+}
+
+###
+GET http://localhost:3000/tasks
+
+###
+GET http://localhost:3000/tasks?search=js
+
+###
+GET http://localhost:3000/tasks/c1f1c430-cecd-11f0-825c-bb2a0387f16e
+
+###
+DELETE http://localhost:3000/tasks/ef77b0f0-cf99-11f0-8e35-a336dde1bf9c
+
+###
+PATCH http://localhost:3000/tasks/ef77b0f0-cf99-11f0-8e35-a336dde1bf9c/status
+Content-Type: application/json
+
+{
+    "title":"",
+    "description":"",
+    "status":"IN_PROGRESS"
+}
